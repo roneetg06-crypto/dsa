@@ -10,3 +10,4 @@
 | 4 | [Check if an Array Is Sorted](stage1_fundamentals/004_check_sorted.py) | - | Traversal | ✅ | ✅ | ✅ |
 | 5 | [Reverse an Array](stage1_fundamentals/005_reverse_array.py) | - | Traversal | ✅ | ✅ | ✅ |
 | 6 | [Linear Search](stage1_fundamentals/006_linear_search.py) | - | Traversal | ✅ | ✅ | ✅ |
+| 7 | [Linear Search](stage1_fundamentals/007_count_occurrences.py) | - | Traversal | ✅ | ✅ | ✅ |
