@@ -3,11 +3,11 @@ Problem : Count Occurrences in an Array
 Pattern : Traversal
 
 Approach (apne shabdon mein):
-  1.
-  2.
+  1. First iterate the code list   
+  2. If found the target add in count plus one 
 
-Time  : O(?)
-Space : O(?)
+Time  : O(N)
+Space : O(1)
 """
 
 
