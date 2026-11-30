@@ -11,3 +11,4 @@
 | 5 | [Reverse an Array](stage1_fundamentals/005_reverse_array.py) | - | Traversal | ✅ | ✅ | ✅ |
 | 6 | [Linear Search](stage1_fundamentals/006_linear_search.py) | - | Traversal | ✅ | ✅ | ✅ |
 | 7 | [Linear Search](stage1_fundamentals/007_count_occurrences.py) | - | Traversal | ✅ | ✅ | ✅ |
+| 7 | [Frequency of Each Element](stage1_fundamentals/008_frequency_count.py) | - | Traversal | ✅ | ✅ | ✅ |
