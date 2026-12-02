@@ -12,4 +12,5 @@
 | 6 | [Linear Search](stage1_fundamentals/006_linear_search.py) | - | Traversal | ✅ | ✅ | ✅ |
 | 7 | [Linear Search](stage1_fundamentals/007_count_occurrences.py) | - | Traversal | ✅ | ✅ | ✅ |
 | 8 | [Frequency of Each Element](stage1_fundamentals/008_frequency_count.py) | - | Traversal | ✅ | ✅ | ✅ |
-| 9 | [Remove Duplicates from a Sorted Array](stage1_fundamentals/009_remove_duplicates.py) | - | Two Pointer or Hashing | ✅ | ✅ | ✅ |
+| 9 | [Remove Duplicates from a Sorted Array](stage1_fundamentals/009_remove_duplicates.py) | https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/ | Two Pointer or Hashing | ✅ | ✅ | ✅ |
+| 10 | [Find the Union of Two Arrays](stage1_fundamentals/010_remove_duplicates.py) | https://leetcode.com/problems/median-of-two-sorted-arrays/description/ | Two Pointer | ✅ | ✅ | ✅ |
